@@ -1,2 +1,7 @@
 Pipfile
 *.txt
+*.png
+*.pdf
+*.jpg
+*.jpeg
+*.gif
